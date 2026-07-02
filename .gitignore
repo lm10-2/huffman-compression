@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+*.exe
+*.o
+*.obj
+*.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Compressed test outputs
+*.huff
+*.verify_tmp
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile
